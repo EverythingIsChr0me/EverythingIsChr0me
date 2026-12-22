@@ -44,6 +44,16 @@ SQL Server               ████████████                   
 WCF                      ██████                            17   (you know who you are)
 ```
 
+<details>
+<summary>Expired certifications, kept for display purposes</summary>
+<br>
+
+- Microsoft 365 Certified: Teams Voice Engineer Expert (2022 – 2023). I can still hear the dial tone.
+- Microsoft Certified: Teams Administrator Associate (2020 – 2022)
+- Microsoft 365 Certified: Security Administrator Associate (2019 – 2021)
+
+</details>
+
 ## On air
 
 A few episodes of [Work Modern](https://www.youtube.com/@WorkModern):
@@ -59,22 +69,6 @@ A few episodes of [Work Modern](https://www.youtube.com/@WorkModern):
 
 - **[The 2027 Legal Playbook](https://www.youtube.com/watch?v=kPv6wqIJZzM)** (November 2026): What lawyers should delegate to AI, and where their judgment matters most.
 - **Microsoft EC One** (June 2026): Inaugural speaker.
-
-## Community
-
-- 🏛️ **Dana Point Historical Society**, board member since 2017. I advise on technology. It's the one place where "legacy system" is a compliment.
-- 🏮 **Dana Point Lantern Village Association**, board member, 2019 – 2024.
-- 🧑‍🏫 **STEM technology lead** for a middle school PTSA, 2013 – 2015. Helped bring coding into the classroom. Toughest stakeholders of my career.
-
-<details>
-<summary>Expired certifications, kept for display purposes</summary>
-<br>
-
-- Microsoft 365 Certified: Teams Voice Engineer Expert (2022 – 2023). I can still hear the dial tone.
-- Microsoft Certified: Teams Administrator Associate (2020 – 2022)
-- Microsoft 365 Certified: Security Administrator Associate (2019 – 2021)
-
-</details>
 
 ---
 
