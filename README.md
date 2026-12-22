@@ -65,11 +65,6 @@ A few episodes of [Work Modern](https://www.youtube.com/@WorkModern):
 - **Jul 7, 2026:** [The Origins of Autopilot: Building Microsoft Scout](https://www.youtube.com/watch?v=YTTlqdVXL2k), with Omar Shahine and Jakob Werner
 - **Mar 31, 2026:** [He Gave OpenClaw Access to Teams](https://www.youtube.com/watch?v=AHG6aigfy8M), with [Brad Groux](https://github.com/BradGroux), whose profile is the reason this one exists
 
-## Speaking
-
-- **[The 2027 Legal Playbook](https://www.youtube.com/watch?v=kPv6wqIJZzM)** (November 2026): What lawyers should delegate to AI, and where their judgment matters most.
-- **Microsoft EC One** (June 2026): Inaugural speaker.
-
 ---
 
 <sub>Rendered in Orange County, California. Opinions are mine, not Microsoft's. There is one dead pixel in my profile photo: known issue, won't fix.</sub>
