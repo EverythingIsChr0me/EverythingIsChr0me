@@ -16,8 +16,6 @@ I stay close to the technology. I build agents, apps and automation, and what br
 - 🏗️ **[AEC Plugins for Cowork](https://github.com/EverythingIsChr0me/aec-cowork-plugins):** Skills that teach Cowork how architecture, engineering and construction teams work. They turn meeting transcripts, estimates and clash reports into drafts for review. The plugins never approve, certify, seal or sign anything. Neither do I.
 - 🎙️ **[Work Modern](https://www.youtube.com/@WorkModern):** A show about AI at work, hosted with Justin Raphael. We talk to the people building this stuff and then try it ourselves, on camera, where the mistakes are searchable.
 
-<img src="./assets/contributions.svg" width="100%" alt="My GitHub contribution grid in chrome. The dark squares were meetings." />
-
 ## Version history
 
 `Grant_Earl_Resume_FINAL_final_v2.docx`
