@@ -23,13 +23,7 @@ I stay close to the technology. I build agents, apps and automation, and what br
 | Version | Modified | Title | Comments |
 | :-- | :-- | :-- | :-- |
 | **8.0** (current) | Mar 2011 – now | **Microsoft**<br>Principal Solutions Engineer, AI Workforce | Works with enterprise customers on Microsoft 365 Copilot, Copilot Studio, Foundry and Agent 365. Still checked out by Grant Earl. |
-| **7.0** | Oct 2009 – Mar 2011 | **Neudesic**<br>Regional Practice Director | Restored from version 3.0. |
-| **6.0** | Jun 2009 – Oct 2009 | **TechPath**<br>Portals and Collaboration Practice Lead | Strategy and architecture for the portals practice. |
-| **5.0** | Jan 2008 – Jun 2009 | **Independent**<br>SharePoint Architect | Intranets and extranets. Sole approver in the approval workflow. |
-| **4.0** | May 2004 – Oct 2004 | **Immedient**<br>Consultant | Minor version. |
-| **3.0** | Oct 2003 – Jan 2008 | **Neudesic**<br>Principal Consultant, Regional Practice Lead | See version 7.0. |
-| **2.0** | Mar 2001 – May 2004 | **The Irvine Company**<br>Senior Developer / Analyst | No comments were provided for this version. |
-| **1.0** | Sep 1999 – Mar 2001 | **USAutoNews.com**<br>Senior Web Developer | Best viewed at 800×600. |
+| **1.0 – 7.0** | 1999 – 2011 | **Various consulting**<br>▓▒░▓▓▒ ░▓▒▒▓░▓ ▒▓░ | Seven versions, pixelated to protect the clients. If you squint, it's SharePoint. |
 | **0.1** (draft) | 1994 – 1999 | **Northeastern University**<br>B.S., Communication Studies, Computer Science | Varsity crew and Student-Athlete Advisory Board. Learned to move fast while facing backward. |
 
 ## The stack
